@@ -1,0 +1,36 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://7hr34thun73r.github.io/badges/assertion.json",
+  "recipient": {
+    "type": "email",
+    "hashed": false,
+    "identity": "stefgr61@gmail.com"
+  },
+  "badge": {
+    "@context": "https://w3id.org/openbadges/v2",
+    "type": "BadgeClass",
+    "id": "https://7hr34thun73r.github.io/badges/badgeclass.json",
+    "name": "OffSec Certified Professional Plus (OSCP+)",
+    "description": "OffSec Certified Professional Plus (OSCP+) earned by Savvas Tastanis (OSID 57756633).",
+    "image": "https://7hr34thun73r.github.io/badges/oscp_badge_savvas_tastanis.png",
+    "criteria": {
+      "id": "https://7hr34thun73r.github.io/badges/badgeclass.json#criteria",
+      "narrative": "Passed the OSCP+ examination administered by OffSec."
+    },
+    "issuer": {
+      "@context": "https://w3id.org/openbadges/v2",
+      "type": "Profile",
+      "id": "https://7hr34thun73r.github.io/badges/issuer.json",
+      "name": "OffSec",
+      "url": "https://www.offsec.com",
+      "email": "support@offsec.com",
+      "image": "https://7hr34thun73r.github.io/badges/oscp_badge_savvas_tastanis.png"
+    }
+  },
+  "issuedOn": "2026-10-15T00:00:00Z",
+  "expires": "2029-10-15T00:00:00Z",
+  "verification": {
+    "type": "hosted"
+  }
+}
