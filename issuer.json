@@ -1,9 +1,0 @@
-{
-  "@context": "https://w3id.org/openbadges/v2",
-  "type": "Profile",
-  "id": "https://7hr34thun73r.github.io/badges/issuer.json",
-  "name": "OffSec",
-  "url": "https://www.offsec.com",
-  "email": "support@offsec.com",
-  "image": "https://7hr34thun73r.github.io/badges/oscp_badge_savvas_tastanis.png"
-}
