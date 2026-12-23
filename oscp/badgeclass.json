@@ -1,0 +1,13 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "BadgeClass",
+  "id": "https://7hr34thun73r.github.io/badges/oscp/badgeclass.json",
+  "name": "OffSec Certified Professional (OSCP)",
+  "description": "OffSec Certified Professional (OSCP) earned by Savvas Tastanis.",
+  "image": "https://7hr34thun73r.github.io/badges/oscp/oscp_badge_savvas_tastanis.png",
+  "criteria": {
+    "id": "https://7hr34thun73r.github.io/badges/oscp/badgeclass.json#criteria",
+    "narrative": "Passed the OSCP examination administered by OffSec."
+  },
+  "issuer": "https://7hr34thun73r.github.io/badges/oscp/issuer.json"
+}
